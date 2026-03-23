@@ -1,0 +1,31 @@
+table{
+    border-collapse: collapse;
+}
+
+th, td{
+    border: 1px solid black; /* configuração do estilo da borda */
+}
+
+td{
+    height: 25px;
+    font-size: small;
+}
+
+th{
+    height: 40px;
+}
+
+.logo{
+    padding: 10px;
+    width: 90px;
+    height: 100px;
+}
+
+.titulo{
+    font-size: larger;
+}
+
+.dados{
+    height: 60px;
+    padding: 10px;
+}

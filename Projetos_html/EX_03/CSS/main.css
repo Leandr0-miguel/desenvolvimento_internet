@@ -1,0 +1,42 @@
+body {
+    color: rgb(2, 17, 31);
+    /*Gerando o gradiente na body/fundo do site*/
+    background-color: #366996; 
+    /*Não permite que o plano de fundo se repita(opcional nesse caso)*/
+    background-repeat: no-repeat;
+}
+
+ul{
+    background-color: rgba(35, 76, 112, 0.2);
+    border: solid 2px none;
+    padding: 40px;
+    border-radius: 15px;
+}
+
+h1{
+    width: 50%;
+    background-image: linear-gradient(to right, #89aece, #568bb9);
+    padding: 7px;   
+    border-radius: 10px;
+}
+
+hr{
+    border: none;
+    height: 3px;
+    background-color: rgba(26, 59, 90, 0.5);
+    margin-top: 30px;
+}
+
+.local_listas{
+    background-image: linear-gradient(to right, #89aece, #568bb9);
+    padding: 30px;
+    margin-left: 100px;
+    margin-right: 100px;
+    border-radius: 15px;
+}
+
+.container{
+    justify-content: center;
+    align-items: center;
+    padding: 100px;
+}
